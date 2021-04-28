@@ -1,5 +1,3 @@
-# How to submit a Power App sample
-
 This post will guide you through how we can best accept your sample contribution for the Power Apps gallery. 
 
 ## Why
