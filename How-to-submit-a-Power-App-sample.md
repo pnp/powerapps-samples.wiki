@@ -21,14 +21,12 @@ To be able to use the Power Apps Language Toolkit, you will need to
 * Open that local folder
 * Locate the `build.cmd` file
 * Using the contextual menu (i.e.: Right-click), select **Run as Administrator**
-* In the Pop up Window, click **more information**
+* In the Pop-up Window, click **more information**
 * Select **Run anyway**
 
 Please note, that the command prompt will open, show a few lines and then close automatically again.
 
 Please also note, that you can now find a **bin** folder in the local folder you extracted the PowerApps Language Toolkit to. In this **bin** folder, you will find a **Debug** folder, and inside of the **debug** folder you will find a **PASopa** folder.
-
-![folder structure](media/How-to-submit-a-Power-App-sample/PASopa-folder.png)
 
 ## Download the `.msapp` file
 
@@ -45,7 +43,7 @@ Please also note, that you can now find a **bin** folder in the local folder you
 
 Now that we have the `.msapp` file of the app:
 
-* Use the WINDOWS key on your keyboard and search for **Command Prompt** (first few letters should do)
+* Use the WINDOWS key on your keyboard and search for **Command Prompt** (the first few letters should do)
 * Run as an Administrator
 * Copy the path of the `PASopa` folder
 * Using the command prompt, enter `cd <your PASopa path>`
@@ -56,6 +54,38 @@ Now that we have the `.msapp` file of the app:
 
 Please note that you will now find all source code files in that new folder. You can open the folder in a code editor of your choice, for example, [Visual Studio Code](https://code.visualstudio.com/Download).
 
+
+## Create the folder structure
+
+Create a folder matching the name of your sample under the `samples` folder.
+
+The sample folder should contain the following folder structure:
+
+- **assets** - where you'll put the screenshots for your sample. We'll also add a `sample.json` which will contain the metadata for the samples gallery -- but don't worry about creating it, we'll take care of it.
+- **sourcecode** - this is where you'll put the unpacked source code. It will most likely contain the following folder structure (which may change, depending on the version of the tool)
+    - **\src** - the control and component files. This contains the sources.
+       - \*.pa.yaml - the formulas extracted from the control.json file.  **This is the place to edit your formulas.**- 
+       - CanvasManifest.json - a manifest file. This contains what is normally in the header, properties, and `publishInfo`.
+       - \*.json - the raw control.json file.
+       - \EditorState\*.editorstate.json - cached information for Studio to use.
+    - **\DataSources** - all data sources used by the app.
+    - **\Connections** - connection instances saved with this app and used when reloading into studio. 
+    - **\Assets** - media files embedded in the app.
+    - **\pkgs** - A downloaded copy of external references, such as templates, API Definition files, and component libraries. These are similar to nuget/npm references.
+    - **\other** - all miscellaneous files needed to recreate the .msapp
+       - entropy.json - volatile elements (like timestamps) are extracted to this file. This helps reduce noisy diffs in other files while ensuring that we can still round trip.
+       - Holds other files from the `.msapp`, such as what is in `\references`
+
+> NOTE: When merging the pull request, we'll pack the source code and generate a `.msapp` file. We'll place it in the **solution** folder. 
+
+## Adding a `README.md`
+
+Each sample must have a `README.md` which will help people understand how cool your sample is and how to use it.
+
+Copy the `README.md` template from [https://github.com/pnp/powerapps-samples/blob/main/samples/README-template.md](https://github.com/pnp/powerapps-samples/blob/main/samples/README-template.md) and save it in the root of your sample folder as `README.md`.
+
+Take the time to fill the template to the best of your ability. You spent your time building an awesome sample, you should definitely take a moment more to explain why it is awesome!
+
 ## submit as a sample
 
 Well done! Now you can submit these source code files as a sample. Please, use the following steps:
@@ -64,7 +94,7 @@ Well done! Now you can submit these source code files as a sample. Please, use t
 * commit your files
 * Pull Request using by filling out the PR template
 
-Please do not forget to provide as well a `README.md` file which explains what your sample is about. Use the [provided template](https://github.com/pnp/powerapps-samples/blob/main/samples/README-template.md).
+Please do not forget to provide as well a `README.md` file that explains what your sample is about. Use the [provided template](https://github.com/pnp/powerapps-samples/blob/main/samples/README-template.md).
 
 If this all sounds confusing to you and you are new on GitHub - you are more than welcome to attend the [Sharing Is Caring](https://pnp.github.io/sharing-is-caring/) sessions, where we guide you through using GitHub and making your first PR.
 
