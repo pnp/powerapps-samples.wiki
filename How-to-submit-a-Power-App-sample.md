@@ -61,7 +61,8 @@ Create a folder matching the name of your sample under the `samples` folder.
 
 The sample folder should contain the following folder structure:
 
-- **assets** - where you'll put the screenshots for your sample. We'll also add a `sample.json` which will contain the metadata for the samples gallery -- but don't worry about creating it, we'll take care of it.
+- **assets** - where you'll put the screenshots for your sample. 
+  > We'll also add a `sample.json` which will contain the metadata for the samples gallery -- but don't worry about creating it, we'll take care of it.
 - **sourcecode** - this is where you'll put the unpacked source code. It will most likely contain the following folder structure (which may change, depending on the version of the tool)
     - **\src** - the control and component files. This contains the sources.
        - \*.pa.yaml - the formulas extracted from the control.json file.  **This is the place to edit your formulas.**- 
