@@ -79,6 +79,16 @@ The sample folder should contain the following folder structure:
 
 > NOTE: When merging the pull request, we'll pack the source code and generate a `.msapp` file. We'll place it in the **solution** folder. 
 
+## Adding screenshots
+
+People should be able to tell how awesome your sample is without having to download it and install it. 
+
+That's why we use screenshots.
+
+Please provide at least one high-quality screenshot of your Power App and place it in your sample folder's `assets` folder . If possible, use a resolution of 1920x1080 -- or an aspect ratio of 16:9. You can add as many screen shots as you'd like to help users understand your sample without having to download it and install it.
+
+If you feel fancy, you can even add an animated `.gif` so that people can see your sample in action (as long as you promise to pronounce it "gif", not "jif")
+
 ## Adding a `README.md`
 
 Each sample must have a `README.md` which will help people understand how cool your sample is and how to use it.
@@ -87,7 +97,7 @@ Copy the `README.md` template from [https://github.com/pnp/powerapps-samples/blo
 
 Take the time to fill the template to the best of your ability. You spent your time building an awesome sample, you should definitely take a moment more to explain why it is awesome!
 
-## submit as a sample
+## Submit as a sample
 
 Well done! Now you can submit these source code files as a sample. Please, use the following steps:
 
@@ -95,7 +105,6 @@ Well done! Now you can submit these source code files as a sample. Please, use t
 * commit your files
 * Pull Request using by filling out the PR template
 
-Please do not forget to provide as well a `README.md` file that explains what your sample is about. Use the [provided template](https://github.com/pnp/powerapps-samples/blob/main/samples/README-template.md).
 
 If this all sounds confusing to you and you are new on GitHub - you are more than welcome to attend the [Sharing Is Caring](https://pnp.github.io/sharing-is-caring/) sessions, where we guide you through using GitHub and making your first PR.
 
