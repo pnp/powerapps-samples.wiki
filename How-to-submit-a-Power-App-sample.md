@@ -81,7 +81,7 @@ The sample folder should contain the following folder structure:
 
 ## Adding screenshots
 
-People should be able to tell how awesome your sample is without having to download it and install it. 
+People should be able to tell how awesome your sample is without having to download it and install it.
 
 That's why we use screenshots.
 
@@ -96,6 +96,12 @@ Each sample must have a `README.md` which will help people understand how cool y
 Copy the `README.md` template from [https://github.com/pnp/powerapps-samples/blob/main/samples/README-template.md](https://github.com/pnp/powerapps-samples/blob/main/samples/README-template.md) and save it in the root of your sample folder as `README.md`.
 
 Take the time to fill the template to the best of your ability. You spent your time building an awesome sample, you should definitely take a moment more to explain why it is awesome!
+
+Make sure to include the screenshots you created in the `README.md` file. You should be able to insert screenshots by using the following syntax:
+
+```markdown
+![Describe the image](./assets/yourfilename.png)
+```
 
 ## Submit as a sample
 
