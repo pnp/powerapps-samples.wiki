@@ -2,31 +2,14 @@ This post will guide you through how we can best accept your sample contribution
 
 ## Why
 
-To make your app reusable, so that more people can benefit from it, we want to share the source code files. Unfortunately, when you save your Canvas App from Power Apps Studio, it is saved in one opaque .msapp file. To be able to get the source files, you will need to use the Power Apps Language Toolkit to extract all files from the .msapp file. This way, 
+To make your app reusable, so that more people can benefit from it, we want to share the source code files. Unfortunately, when you save your Canvas App from Power Apps Studio, it is saved in one opaque .msapp file. To be able to get the source files, you will need to use the Power Apps CLI to extract all files from the `.msapp` file. This way, 
 
 * developers can not only open the source code in their code editor of choice but can effectively manage the code of a Canvas app in GitHub or Azure DevOps. This makes a huge difference as we can't look into .msapp files. 
-* makers can still open the .msapp file to easily import an app sample into their environment
+* makers can still open the `.msapp` file to easily import an app sample into their environment
 
 ## Prerequisites
 
-To be able to use the Power Apps Language Toolkit, you will need to 
-
-* Install [Visual Studio Code](https://code.visualstudio.com/)
-* Install [.NET Core 3.1.x (x64)](https://dotnet.microsoft.com/download/dotnet-core/3.1)
-* Download the Power Apps Language Toolkit
-  * Browse to [github.com/microsoft/PowerApps-Language-Tooling](https://github.com/microsoft/PowerApps-Language-Tooling)
-  * Select **Code**
-  * Select **Download ZIP**
-* Extract the Power Apps Language Toolkit to a local folder
-* Open that local folder
-* Locate the `build.cmd` file
-* Using the contextual menu (i.e.: Right-click), select **Run as Administrator**
-* In the Pop-up Window, click **more information**
-* Select **Run anyway**
-
-Please note, that the command prompt will open, show a few lines and then close automatically again.
-
-Please also note, that you can now find a **bin** folder in the local folder you extracted the PowerApps Language Toolkit to. In this **bin** folder, you will find a **Debug** folder, and inside of the **debug** folder you will find a **PASopa** folder.
+To unpack the source code for your `.msapp` file, you will need to use the [Power Apps CLI](https://docs.microsoft.com/powerapps/developer/data-platform/powerapps-cli) 
 
 ## Download the `.msapp` file
 
@@ -44,13 +27,14 @@ Please also note, that you can now find a **bin** folder in the local folder you
 Now that we have the `.msapp` file of the app:
 
 * Use the WINDOWS key on your keyboard and search for **Command Prompt** (the first few letters should do)
-* Run as an Administrator
-* Copy the path of the `PASopa` folder
-* Using the command prompt, enter `cd <your PASopa path>`
+* Using the command prompt, enter `cd <path to the sample>`
 * Copy the path of the `.msapp` file
 * Create a new folder in your app folder
-* Copy the path of that new folder
-* Using the command prompt, enter `pasopa -unpack <your msappfile path> <new folder path>`
+* Using the command prompt, type:
+  ```bash
+  pac canvas pack --sources pathtosourcefolder --msapp pathtomsapp
+  ```
+  Making sure to replace `pathtosourcefolder` to point to the folder where you want to extract the source, and `pathtomsapp` to point to the path of the `.msapp` file 
 
 Please note that you will now find all source code files in that new folder. You can open the folder in a code editor of your choice, for example, [Visual Studio Code](https://code.visualstudio.com/Download).
 
