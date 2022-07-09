@@ -32,9 +32,9 @@ Now that we have the `.msapp` file of the app:
 * Create a new folder in your app folder
 * Using the command prompt, type:
   ```bash
-  pac canvas pack --sources pathtosourcefolder --msapp pathtomsapp
+  pac canvas unpack --msapp pathtomsapp --sources pathtosourcefolder
   ```
-  Making sure to replace `pathtosourcefolder` to point to the folder where you want to extract the source, and `pathtomsapp` to point to the path of the `.msapp` file 
+  Making sure to replace `pathtosourcefolder` to point to the folder where you want to extract the source, and `pathtomsapp` to point to the path of the `.msapp` file .  **Be sure to wrap values that have spaces!
 
 Please note that you will now find all source code files in that new folder. You can open the folder in a code editor of your choice, for example, [Visual Studio Code](https://code.visualstudio.com/Download).
 
