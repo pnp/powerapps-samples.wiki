@@ -13,7 +13,7 @@ To unpack the source code for your solution, you will need to use the Power Plat
 ## Clone the solution
 
 * Open up Visual Studio Code
-* Open a terminal by going to `Terminal` > `New Terminal` or by using `ctrl +     `   `
+* Open a terminal by going to `Terminal` > `New Terminal` or by using `ctrl + backtick`
 * Create a new auth profile by using the the `pac auth create` command ([Link](https://aka.ms/pac/auth#pac-auth-create)) or by using the Power Platform Tools pane in Visual Studio Code (that's the Power Apps icon in the activity bar that's on the left of in Visual Studio Code)
 * Make sure that you are connected to the right environment by using the `pac org who` command. This will show you to which environment you are connected. If you are not connected to the right environment, you can switch by using the `pac org select` command ([link](https://aka.ms/pac/org#pac-org-select))
 * To clone the solution we need the internal name of the solution. If you don't know it by heart, you can list all the solutions in the environment by using the `pac solution list` command ([link](https://aka.ms/pac/solution#pac-solution-list))
